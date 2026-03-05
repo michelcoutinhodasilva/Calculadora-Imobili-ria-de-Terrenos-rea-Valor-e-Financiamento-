@@ -1,2 +1,0 @@
-﻿# Calculadora-Imobili-ria-de-Terrenos-rea-Valor-e-Financiamento-
-
